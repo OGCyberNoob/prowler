@@ -1,0 +1,3 @@
+@echo off
+rem Windows launcher: azcli-checks.cmd --shell pwsh --compliance ...
+python "%~dp0azcli-checks" %*
